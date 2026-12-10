@@ -117,4 +117,9 @@ I’m looking for opportunities to build, learn, and contribute in software engi
 - [LinkedIn](https://www.linkedin.com/in/your-profile)
 - [Email](mailto:cdiaz14@charlotte.edu)
 
+## Other Links
+- [Portfolio](https://supersoftwareandsilicon.com/)
+- [DevLog](https://blog.supersoftwareandsilicon.com)
+- [Newsletter](https://supersoftwarelab.substack.com/)
+
 > “Building useful technology with real impact.”

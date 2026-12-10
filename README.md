@@ -114,7 +114,7 @@ I’m looking for opportunities to build, learn, and contribute in software engi
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/your-profile)
+- [LinkedIn](https://www.linkedin.com/in/software-and-silicon/)
 - [Email](mailto:cdiaz14@charlotte.edu)
 
 ## Other Links

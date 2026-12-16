@@ -6,6 +6,11 @@ I’m a Computer Engineering and Electrical Engineering student at the Universit
 - 🎓 B.S. in Computer Engineering & B.S. in Electrical Engineering
 - 📌 Concentration: Machine Learning | Mathematics | Artificial Intelligence Fundamentals
 - 📧 cdiaz14@charlotte.edu
+
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi, redrawn every night from my GitHub activity" />
+</p>
+
 ---
 
 ## About Me
